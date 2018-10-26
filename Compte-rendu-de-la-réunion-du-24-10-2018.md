@@ -17,7 +17,7 @@ Le projet est proposé par l’entreprise CS en partenariat avec le CNES. Il con
 
 L’étude bibliographique
 ======================
-Pour ce projet il y aura 2 états de l’art à faire, le premier concerne les méthodes de maillage et le second sur la classification de zone du MNS pour détecter les objets à retirer. Pour réaliser le premier, il nous a déjà été fournis une bibliographie. Cependant il est possible de regarder d’autre articles afin de faire une étude plus complète.
+Pour ce projet il y aura 2 états de l’art à faire, le premier concerne les méthodes de maillage et le second sur la classification de zone du MNS pour détecter les objets à retirer. Pour réaliser le premier, il nous a déjà été fournis une bibliographie. Cependant il est possible de regarder d’autres articles afin de faire une étude plus complète.
     
 Les attentes du client à court et long termes
 =======================================
