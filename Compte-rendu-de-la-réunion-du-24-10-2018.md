@@ -33,7 +33,7 @@ Proposer une étude concernant l’emplois de méthode pour l’extraction d’u
 
 Organisation et gestion du projet
 ============================
-Il a été convenu lors de la réunion de la durée de sprint: 3 semaines. Chaque sprint se terminera par un compte rendu au client lui permettant de mesurer l’avancement de notre compréhension du domaine et offre aussi la possibilité de mettre en avant les difficultés, remarques, demandes,...
+Il a été convenu lors de la réunion de la durée de sprint: 1 semaines. Chaque sprint se terminera par un compte rendu au client lui permettant de mesurer l’avancement de notre compréhension du domaine et offre aussi la possibilité de mettre en avant les difficultés, remarques, demandes,...
 
 Les livrables
 ===============
