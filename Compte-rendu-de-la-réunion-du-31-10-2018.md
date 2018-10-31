@@ -83,3 +83,7 @@ L’utilisation d’un script ou une modification de .bashrc est aussi possible.
 Date de la prochaine réunion
 ============================
 La prochaine réunion a été programmée pour le 08/11/2018 à 8H, le lieu de réunion reste à déterminer.
+
+Commentaires
+==============
+Commentaires dans l'issue #2
