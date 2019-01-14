@@ -1,5 +1,15 @@
 Dans le but de simplifier la manipulation de données sortant du satellite to stereo pipeline une sortie netcdf est généré avec le reste des sortie du logiciel. Cette sortie consiste en un ensemble de fichier nommées data.nc qui peuvent se retrouver dans les différents répertoires de tuile en sortie de s2p. Il y a un fichier par tuile.
 
+# Prérequis
+
+Pour utiliser s2p avec la sortie netcdf il est néscessaire de posséder le paquet libnetcdf, au moins à la version 4.1.3 (dernière version sur ubuntu Trusty).
+Sur ubuntu
+`apt-get install libnetcdf-dev`
+Le code de netcdf est diponible aux liens suivants:
+* [Dernière version](https://github.com/Unidata/netcdf-c/releases)
+* [4.1.3](https://www.unidata.ucar.edu/software/netcdf/release-notes-4.1.3.html)
+
+
 # Description du fichier
 
 ## Dimensions
