@@ -1,4 +1,4 @@
-Dans le but de simplifier la manipulation de données sortant du satellite to stereo pipeline une sortie netcdf est généré avec le reste des sortie du logiciel. Cette sortie consiste en un ensemble de fichier nommées data.nc qui peuvent se retrouver dans les différents répertoires de tuile en sortie de s2p. Il y a un fichier par tuile. La déclaration des fonctions associé à la création du fichier se trouve dans le fichier 'netcdf.h'.
+Dans le but de simplifier la manipulation de données sortant du satellite to stereo pipeline une sortie netcdf est généré avec le reste des sortie du logiciel. Cette sortie consiste en un ensemble de fichier nommées data.nc qui peuvent se retrouver dans les différents répertoires de tuile en sortie de s2p. Il y a un fichier par tuile. La déclaration des fonctions associé à la création du fichier se trouve dans le fichier netcdf.h.
 
 # Prérequis
 
